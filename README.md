@@ -1,1 +1,1 @@
-# Fit-modal-bot
+Chatbot for fitness and diet recomendation
